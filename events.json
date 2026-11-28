@@ -1,6 +1,6 @@
 {
  "source": "https://brockvilletourism.com/shows-and-events/",
- "updated_at": "2026-11-26T03:24:37.980274-05:00",
+ "updated_at": "2026-11-28T15:09:12.042105-05:00",
  "count": 20,
  "events": [
   {
@@ -148,10 +148,22 @@
  "notices_count": 12,
  "notices": [
   {
-   "title": "Applications for Boards and Committees Close November 25",
-   "date": "2026-11-24",
-   "url": "https://brockville.com/announcement/applications-for-boards-and-committees-close-november-25/",
-   "excerpt": "The City of Brockville is reminding residents that applications for vacancies on select municipal boards and committees close on Wednesday, November 25, 2026, at 4 p.m. Current..."
+   "title": "Help Shape the 2027 City Budget",
+   "date": "2026-11-27",
+   "url": "https://brockville.com/announcement/help-shape-the-2027-city-budget/",
+   "excerpt": "The City of Brockville is inviting residents to share their ideas and priorities as Council begins planning for the 2027 municipal budget. From November 27 to December 11, resid..."
+  },
+  {
+   "title": "A Lifetime of Memories at the Memorial Centre Inspires $100,000 Gift to Brockville’s Your Space to Play Campaign",
+   "date": "2026-11-27",
+   "url": "https://brockville.com/announcement/a-lifetime-of-memories-at-the-memorial-centre-inspires-100000-gift-to-brockvilles-your-space-to-play-campaign/",
+   "excerpt": "BROCKVILLE, ON – More than 70 years ago, Brockville’s Memorial Centre became the setting for a moment that would shape the rest of Bill Ferguson’s life. It was there that he met..."
+  },
+  {
+   "title": "Road Closure Lifted at King Street and Bartholomew Street",
+   "date": "2026-11-26",
+   "url": "https://brockville.com/announcement/road-closure-lifted-at-king-street-and-bartholomew-street/",
+   "excerpt": "The road closure at King Street and Bartholomew Street has been lifted. Crews have successfully completed the replacement of aging underground infrastructure and prepared the co..."
   },
   {
    "title": "Public Notice – Suspicious Look-Alike Domain",
@@ -164,12 +176,6 @@
    "date": "2026-11-13",
    "url": "https://brockville.com/announcement/new-council-and-committee-meeting-portal-now-available/",
    "excerpt": "The City has launched Qualigraf, our new agenda management system. Residents can conveniently access Council and Committee agendas, minutes, and meeting videos in one place. Int..."
-  },
-  {
-   "title": "Applications Open for Board and Committee Members",
-   "date": "2026-11-11",
-   "url": "https://brockville.com/announcement/applications-open-for-board-and-committee-members/",
-   "excerpt": "The City of Brockville is currently accepting applications from residents interested in serving on a board or committee. Volunteer members provide valuable community perspective..."
   },
   {
    "title": "Brockville Transit Bus Stop Changes Effective December 1",
@@ -212,12 +218,6 @@
    "date": "2026-09-21",
    "url": "https://brockville.com/announcement/city-manager-sandra-macdonald-announces-retirement-after-32-years/",
    "excerpt": "Brockville, ON – Monday, September 21, 2026 – The City of Brockville announces the upcoming retirement of City Manager Sandra MacDonald, effective March 31, 2027, following more..."
-  },
-  {
-   "title": "New Specialized (Para) Transit Booking Platform Improves Rider Experience",
-   "date": "2026-09-10",
-   "url": "https://brockville.com/announcement/new-specialized-para-transit-booking-platform-improves-rider-experience/",
-   "excerpt": "Brockville, ON – September 10, 2026 – The City of Brockville is continuing to invest in accessible public transit services through the implementation of a new Specialized (Para)..."
   }
  ]
 }
