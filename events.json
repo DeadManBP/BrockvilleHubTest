@@ -1,6 +1,6 @@
 {
  "source": "https://brockvilletourism.com/shows-and-events/",
- "updated_at": "2026-12-01T21:40:47.214880-05:00",
+ "updated_at": "2026-12-03T02:29:49.669476-05:00",
  "count": 20,
  "events": [
   {
@@ -148,6 +148,12 @@
  "notices_count": 12,
  "notices": [
   {
+   "title": "Temporary City Hall Closure",
+   "date": "2026-12-02",
+   "url": "https://brockville.com/announcement/temporary-city-hall-closure/",
+   "excerpt": "Please be advised that Brockville City Hall will be temporarily closed on Thursday, December 3, 2026, from 11:30 a.m. to 2:00 p.m. while staff attend an employee recognition eve..."
+  },
+  {
    "title": "Reminder: Help Shape the 2027 City Budget",
    "date": "2026-11-27",
    "url": "https://brockville.com/announcement/help-shape-the-2027-city-budget/",
@@ -212,12 +218,6 @@
    "date": "2026-10-01",
    "url": "https://brockville.com/announcement/indoor-public-skating-2026-2027/",
    "excerpt": "Get ready to lace up your skates! Our indoor public and adult skating schedule is here, and it’s the perfect way to stay active and have fun all season long! Whether you’re glid..."
-  },
-  {
-   "title": "City Manager Sandra MacDonald Announces Retirement After 32 Years",
-   "date": "2026-09-21",
-   "url": "https://brockville.com/announcement/city-manager-sandra-macdonald-announces-retirement-after-32-years/",
-   "excerpt": "Brockville, ON – Monday, September 21, 2026 – The City of Brockville announces the upcoming retirement of City Manager Sandra MacDonald, effective March 31, 2027, following more..."
   }
  ]
 }
