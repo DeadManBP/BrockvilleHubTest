@@ -1,22 +1,8 @@
 {
  "source": "https://brockvilletourism.com/shows-and-events/",
- "updated_at": "2026-12-04T15:54:19.433605-05:00",
+ "updated_at": "2026-12-05T02:52:24.276749-05:00",
  "count": 20,
  "events": [
-  {
-   "title": "Candlelight Tours at Fulford Place",
-   "url": "https://brockvilletourism.com/event/candlelight-tours-at-fulford-place/",
-   "start": "2026-12-04 16:00:00",
-   "end": "2026-12-04 20:00:00",
-   "location": "Fulford Place, 287 King St. E, Brockville, ON"
-  },
-  {
-   "title": "Victorian Christmas Market at Fun Art",
-   "url": "https://brockvilletourism.com/event/victorian-christmas-market-at-fun-art/",
-   "start": "2026-12-04 17:00:00",
-   "end": "2026-12-04 20:00:00",
-   "location": "11 Perth St. Brockville Fun Art Paint Parties"
-  },
   {
    "title": "Brockville Farmers’ Christmas Market at the Aquatarium",
    "url": "https://brockvilletourism.com/event/brockville-farmers-christmas-market-at-the-aquatarium/",
@@ -72,6 +58,13 @@
    "start": "2026-12-12 16:00:00",
    "end": "2026-12-12 20:00:00",
    "location": "Fulford Place, 287 King St. E, Brockville, ON"
+  },
+  {
+   "title": "Free Public Skating at Youth Arena Sponsored by LA Knapp Inc",
+   "url": "https://brockvilletourism.com/event/free-public-skating-at-youth-arena-sponsored-by-la-knapp-inc-4/",
+   "start": "2026-12-12 20:00:00",
+   "end": "2026-12-12 21:00:00",
+   "location": "Youth Arena, 138 Broadway Ave, Brockville ON"
   },
   {
    "title": "Sunday Funday",
@@ -142,17 +135,18 @@
    "start": "2026-12-28 09:00:00",
    "end": "2026-12-28 10:00:00",
    "location": "Memorial Centre, 100 Magedoma Blvd, Brockville ON"
+  },
+  {
+   "title": "Free Public Skating at Youth Arena Sponsored by LA Knapp Inc",
+   "url": "https://brockvilletourism.com/event/free-public-skating-at-youth-arena-sponsored-by-la-knapp-inc-7/",
+   "start": "2027-01-02 20:00:00",
+   "end": "2027-01-02 21:00:00",
+   "location": "Youth Arena, 138 Broadway Ave, Brockville ON"
   }
  ],
  "notices_source": "https://brockville.com/announcements/",
  "notices_count": 12,
  "notices": [
-  {
-   "title": "Temporary City Hall Closure",
-   "date": "2026-12-02",
-   "url": "https://brockville.com/announcement/temporary-city-hall-closure/",
-   "excerpt": "Please be advised that Brockville City Hall will be temporarily closed on Thursday, December 3, 2026, from 11:30 a.m. to 2:00 p.m. while staff attend an employee recognition eve..."
-  },
   {
    "title": "Reminder: Help Shape the 2027 City Budget",
    "date": "2026-11-27",
@@ -218,6 +212,12 @@
    "date": "2026-09-21",
    "url": "https://brockville.com/announcement/city-manager-sandra-macdonald-announces-retirement-after-32-years/",
    "excerpt": "Brockville, ON – Monday, September 21, 2026 – The City of Brockville announces the upcoming retirement of City Manager Sandra MacDonald, effective March 31, 2027, following more..."
+  },
+  {
+   "title": "New Specialized (Para) Transit Booking Platform Improves Rider Experience",
+   "date": "2026-09-10",
+   "url": "https://brockville.com/announcement/new-specialized-para-transit-booking-platform-improves-rider-experience/",
+   "excerpt": "Brockville, ON – September 10, 2026 – The City of Brockville is continuing to invest in accessible public transit services through the implementation of a new Specialized (Para)..."
   }
  ]
 }
