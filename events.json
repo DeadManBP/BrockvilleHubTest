@@ -1,6 +1,6 @@
 {
  "source": "https://brockvilletourism.com/shows-and-events/",
- "updated_at": "2026-12-09T06:30:00.797870-05:00",
+ "updated_at": "2026-12-09T22:08:59.573164-05:00",
  "count": 20,
  "events": [
   {
@@ -9,13 +9,6 @@
    "start": "2026-11-28 18:00:00",
    "end": "2027-01-03 22:00:00",
    "location": "Blockhouse Island"
-  },
-  {
-   "title": "Brockville Tourism Symposium",
-   "url": "https://brockvilletourism.com/event/brockville-tourism-symposium/",
-   "start": "2026-12-09 10:00:00",
-   "end": "2026-12-09 14:00:00",
-   "location": "Brockville Arts Centre, 235 King St W, Brockville"
   },
   {
    "title": "Women’s Wellness Art Escape",
@@ -142,11 +135,24 @@
    "start": "2027-01-04 09:00:00",
    "end": "2027-01-04 10:00:00",
    "location": "Memorial Centre, 100 Magedoma Blvd, Brockville ON"
+  },
+  {
+   "title": "Free Public Skating at Youth Arena Sponsored by LA Knapp Inc",
+   "url": "https://brockvilletourism.com/event/free-public-skating-at-youth-arena-sponsored-by-la-knapp-inc-8/",
+   "start": "2027-01-09 20:00:00",
+   "end": "2027-01-09 21:00:00",
+   "location": "Youth Arena, 138 Broadway Ave, Brockville ON"
   }
  ],
  "notices_source": "https://brockville.com/announcements/",
  "notices_count": 12,
  "notices": [
+  {
+   "title": "Council Highlights: December 8, 2026",
+   "date": "2026-12-08",
+   "url": "https://brockville.com/announcement/council-highlights-december-8-2026/",
+   "excerpt": "At its Regular Council Meeting on December 8, City Council appointed community members to the Brockville Public Library Board, Brockville Municipal Accessibility Advisory Commit..."
+  },
   {
    "title": "Reminder: Help Shape the 2027 City Budget",
    "date": "2026-11-27",
@@ -212,12 +218,6 @@
    "date": "2026-09-21",
    "url": "https://brockville.com/announcement/city-manager-sandra-macdonald-announces-retirement-after-32-years/",
    "excerpt": "Brockville, ON – Monday, September 21, 2026 – The City of Brockville announces the upcoming retirement of City Manager Sandra MacDonald, effective March 31, 2027, following more..."
-  },
-  {
-   "title": "New Specialized (Para) Transit Booking Platform Improves Rider Experience",
-   "date": "2026-09-10",
-   "url": "https://brockville.com/announcement/new-specialized-para-transit-booking-platform-improves-rider-experience/",
-   "excerpt": "Brockville, ON – September 10, 2026 – The City of Brockville is continuing to invest in accessible public transit services through the implementation of a new Specialized (Para)..."
   }
  ]
 }
