@@ -1,6 +1,6 @@
 {
  "source": "https://brockvilletourism.com/shows-and-events/",
- "updated_at": "2026-12-10T17:51:50.564370-05:00",
+ "updated_at": "2026-12-11T10:12:25.135452-05:00",
  "count": 20,
  "events": [
   {
@@ -9,13 +9,6 @@
    "start": "2026-11-28 18:00:00",
    "end": "2027-01-03 22:00:00",
    "location": "Blockhouse Island"
-  },
-  {
-   "title": "Women’s Wellness Art Escape",
-   "url": "https://brockvilletourism.com/event/womens-wellness-art-escape-4/",
-   "start": "2026-12-10 18:30:00",
-   "end": "2026-12-10 21:00:00",
-   "location": "11 Perth St. Brockville Fun Art Paint Parties"
   },
   {
    "title": "Brockville Farmers’ Christmas Market at the Aquatarium",
@@ -142,6 +135,13 @@
    "start": "2027-01-09 20:00:00",
    "end": "2027-01-09 21:00:00",
    "location": "Youth Arena, 138 Broadway Ave, Brockville ON"
+  },
+  {
+   "title": "Free Parent & Tot Skating Sessions at the Memorial Centre",
+   "url": "https://brockvilletourism.com/event/free-parent-tot-skating-sessions-at-the-memorial-centre-8/",
+   "start": "2027-01-11 09:00:00",
+   "end": "2027-01-11 10:00:00",
+   "location": "Memorial Centre, 100 Magedoma Blvd, Brockville ON"
   }
  ],
  "notices_source": "https://brockville.com/announcements/",
@@ -154,10 +154,10 @@
    "excerpt": "At its Regular Council Meeting on December 8, City Council appointed community members to the Brockville Public Library Board, Brockville Municipal Accessibility Advisory Commit..."
   },
   {
-   "title": "Reminder: Help Shape the 2027 City Budget",
+   "title": "Help Shape the 2027 City Budget – Extended to December 14",
    "date": "2026-11-27",
    "url": "https://brockville.com/announcement/help-shape-the-2027-city-budget/",
-   "excerpt": "A reminder that the City of Brockville is inviting residents to share their ideas and priorities as Council begins planning for the 2027 municipal budget. From November 27 to De..."
+   "excerpt": "Update: Residents and stakeholders now have until Monday, December 14, to submit feedback for the 2027 Municipal Budget. The City of Brockville is inviting residents to share th..."
   },
   {
    "title": "A Lifetime of Memories at the Memorial Centre Inspires $100,000 Gift to Brockville’s Your Space to Play Campaign",
