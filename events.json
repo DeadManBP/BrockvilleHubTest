@@ -1,6 +1,6 @@
 {
  "source": "https://brockvilletourism.com/shows-and-events/",
- "updated_at": "2026-12-12T23:31:06.993976-05:00",
+ "updated_at": "2026-12-13T16:43:11.500710-05:00",
  "count": 20,
  "events": [
   {
@@ -9,20 +9,6 @@
    "start": "2026-11-28 18:00:00",
    "end": "2027-01-03 22:00:00",
    "location": "Blockhouse Island"
-  },
-  {
-   "title": "Sunday Funday",
-   "url": "https://brockvilletourism.com/event/sunday-funday/",
-   "start": "2026-12-13 13:00:00",
-   "end": "2026-12-13 15:30:00",
-   "location": "11 Perth St. Brockville Fun Art Paint Parties"
-  },
-  {
-   "title": "Free Public Skating at Memorial Centre Sponsored by LA Knapp Inc",
-   "url": "https://brockvilletourism.com/event/free-public-skating-at-memorial-centre-sponsored-by-la-knapp-inc/",
-   "start": "2026-12-13 13:00:00",
-   "end": "2026-12-13 14:00:00",
-   "location": "Memorial Centre, 100 Magedoma Blvd, Brockville ON"
   },
   {
    "title": "Christmas . . . Then and Now",
@@ -141,6 +127,20 @@
    "url": "https://brockvilletourism.com/event/free-parent-tot-skating-sessions-at-the-memorial-centre-9/",
    "start": "2027-01-18 09:00:00",
    "end": "2027-01-18 10:00:00",
+   "location": "Memorial Centre, 100 Magedoma Blvd, Brockville ON"
+  },
+  {
+   "title": "Free Public Skating at Youth Arena Sponsored by LA Knapp Inc",
+   "url": "https://brockvilletourism.com/event/free-public-skating-at-youth-arena-sponsored-by-la-knapp-inc-10/",
+   "start": "2027-01-23 20:00:00",
+   "end": "2027-01-23 21:00:00",
+   "location": "Youth Arena, 138 Broadway Ave, Brockville ON"
+  },
+  {
+   "title": "Free Parent & Tot Skating Sessions at the Memorial Centre",
+   "url": "https://brockvilletourism.com/event/free-parent-tot-skating-sessions-at-the-memorial-centre-10/",
+   "start": "2027-01-25 09:00:00",
+   "end": "2027-01-25 10:00:00",
    "location": "Memorial Centre, 100 Magedoma Blvd, Brockville ON"
   }
  ],
