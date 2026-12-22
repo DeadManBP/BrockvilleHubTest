@@ -1,6 +1,6 @@
 {
  "source": "https://brockvilletourism.com/shows-and-events/",
- "updated_at": "2026-12-21T10:30:01.177769-05:00",
+ "updated_at": "2026-12-21T19:40:00.978011-05:00",
  "count": 20,
  "events": [
   {
@@ -23,13 +23,6 @@
    "start": "2026-12-19 18:00:00",
    "end": "2026-12-23 19:30:00",
    "location": "Blockhouse Island"
-  },
-  {
-   "title": "Free Parent & Tot Skating Sessions at the Memorial Centre",
-   "url": "https://brockvilletourism.com/event/free-parent-tot-skating-sessions-at-the-memorial-centre-5/",
-   "start": "2026-12-21 09:00:00",
-   "end": "2026-12-21 10:00:00",
-   "location": "Memorial Centre, 100 Magedoma Blvd, Brockville ON"
   },
   {
    "title": "Free AQ Holiday Train Rides",
@@ -142,11 +135,30 @@
    "start": "2027-01-30 20:00:00",
    "end": "2027-01-30 21:00:00",
    "location": "Youth Arena, 138 Broadway Ave, Brockville ON"
+  },
+  {
+   "title": "Free Parent & Tot Skating Sessions at the Memorial Centre",
+   "url": "https://brockvilletourism.com/event/free-parent-tot-skating-sessions-at-the-memorial-centre-11/",
+   "start": "2027-02-01 09:00:00",
+   "end": "2027-02-01 10:00:00",
+   "location": "Memorial Centre, 100 Magedoma Blvd, Brockville ON"
   }
  ],
  "notices_source": "https://brockville.com/announcements/",
  "notices_count": 12,
  "notices": [
+  {
+   "title": "Outdoor Rotary Rink – Opening Update",
+   "date": "2026-12-21",
+   "url": "https://brockville.com/announcement/outdoor-rotary-rink-opening-update/",
+   "excerpt": "The City of Brockville Parks Department would like to provide residents with an update on the progress of our Outdoor Rink (ODR). Our Parks staff have been working diligently to..."
+  },
+  {
+   "title": "Bartholomew Street Reopens Following Road Reconstruction",
+   "date": "2026-12-21",
+   "url": "https://brockville.com/announcement/bartholomew-street-reopens-following-road-reconstruction/",
+   "excerpt": "Bartholomew Street has reopened following the completion of road reconstruction work for the 2026 construction season. As of December 18, 2026, Bartholomew Street operates as a..."
+  },
   {
    "title": "Mayor invites residents to celebrate 2027 New Year’s Day Levee",
    "date": "2026-12-18",
@@ -206,18 +218,6 @@
    "date": "2026-10-27",
    "url": "https://brockville.com/announcement/certified-election-results-2026-municipal-council/",
    "excerpt": "The certified results for the 2026 Municipal Election have now been finalized. View the certified election results. As of 8:00 p.m. on October 26, a total of 7,460 ballots were..."
-  },
-  {
-   "title": "Reynolds Park Pavilion Construction Begins This Week",
-   "date": "2026-10-05",
-   "url": "https://brockville.com/announcement/reynolds-park-pavilion-construction-begins-this-week/",
-   "excerpt": "Construction is set to begin this week on the Reynolds Park Pavilion project. As work gets underway, the Reynolds Park parking lot will be closed to the public and used by Kehoe..."
-  },
-  {
-   "title": "Indoor Public Skating 2026/2027",
-   "date": "2026-10-01",
-   "url": "https://brockville.com/announcement/indoor-public-skating-2026-2027/",
-   "excerpt": "Get ready to lace up your skates! Our indoor public and adult skating schedule is here, and it’s the perfect way to stay active and have fun all season long! Whether you’re glid..."
   }
  ]
 }
