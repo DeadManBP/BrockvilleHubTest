@@ -1,6 +1,6 @@
 {
  "source": "https://brockvilletourism.com/shows-and-events/",
- "updated_at": "2026-12-22T09:07:57.437028-05:00",
+ "updated_at": "2026-12-22T18:10:58.162878-05:00",
  "count": 20,
  "events": [
   {
@@ -148,6 +148,12 @@
  "notices_count": 12,
  "notices": [
   {
+   "title": "City of Brockville Successfully Transitions to Next Generation 9-1-1",
+   "date": "2026-12-22",
+   "url": "https://brockville.com/announcement/city-of-brockville-successfully-transitions-to-next-generation-9-1-1/",
+   "excerpt": "BROCKVILLE, ON – Emergency communications in Brockville have reached a new milestone with the successful implementation of Next Generation 9-1-1 (NG9-1-1), which officially went..."
+  },
+  {
    "title": "Outdoor Rotary Rink – Opening Update",
    "date": "2026-12-21",
    "url": "https://brockville.com/announcement/outdoor-rotary-rink-opening-update/",
@@ -212,12 +218,6 @@
    "date": "2026-10-30",
    "url": "https://brockville.com/announcement/certified-election-results-2026-school-board-election/",
    "excerpt": "The certified results for the 2026 School Board Election have now been finalized. View the Certified Election Results – 2026 English Public Trustee – UCDSB Ward 5 View the Certi..."
-  },
-  {
-   "title": "Certified Election Results – 2026 Municipal Council",
-   "date": "2026-10-27",
-   "url": "https://brockville.com/announcement/certified-election-results-2026-municipal-council/",
-   "excerpt": "The certified results for the 2026 Municipal Election have now been finalized. View the certified election results. As of 8:00 p.m. on October 26, a total of 7,460 ballots were..."
   }
  ]
 }
