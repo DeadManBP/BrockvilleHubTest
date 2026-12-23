@@ -27,18 +27,24 @@ API = "https://brockvilletourism.com/wp-json/wp/v2/event_listing?per_page=50&ord
 EVENTS_PAGE = "https://brockvilletourism.com/shows-and-events/"
 CITY_ANNOUNCEMENTS = "https://brockville.com/announcements/"
 USER_AGENT = "BrockvilleHubEventUpdater/2.0 (+https://github.com/DeadManBP/BrockvilleHubTest)"
+BROWSER_USER_AGENT = (
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
 
 
 def get(url, attempts=3):
     """Fetch a URL with retries and useful errors instead of parsing error pages."""
     last_error = None
+    user_agent = USER_AGENT
     for attempt in range(attempts):
         try:
             req = urllib.request.Request(
                 url,
                 headers={
-                    "User-Agent": USER_AGENT,
+                    "User-Agent": user_agent,
                     "Accept": "application/json,text/html,application/xhtml+xml,*/*;q=0.8",
+                    "Accept-Language": "en-US,en;q=0.9",
                 },
             )
             with urllib.request.urlopen(req, timeout=30) as response:
@@ -50,6 +56,12 @@ def get(url, attempts=3):
             if not body.strip():
                 raise RuntimeError(f"Empty response from {url} (HTTP {status})")
             return body, content_type
+        except urllib.error.HTTPError as exc:
+            last_error = exc
+            if exc.code in (403, 429):
+                user_agent = BROWSER_USER_AGENT
+            if attempt + 1 < attempts:
+                time.sleep(2 ** attempt)
         except Exception as exc:
             last_error = exc
             if attempt + 1 < attempts:
@@ -223,6 +235,7 @@ def fetch_events_from_api(now):
         seen.add(url)
         title = clean_text((item.get("title") or {}).get("rendered", ""))
         try:
+            time.sleep(0.15)
             event = event_from_page(url, title)
         except Exception as exc:
             print(f"Skipping event page {url}: {exc}", file=sys.stderr)
@@ -236,6 +249,7 @@ def fetch_events_from_page(now):
     events = []
     for url in discover_event_links():
         try:
+            time.sleep(0.15)
             event = event_from_page(url)
         except Exception as exc:
             print(f"Skipping fallback event page {url}: {exc}", file=sys.stderr)
@@ -297,13 +311,19 @@ def main():
     previous = load_previous(args.out)
 
     try:
-        events = fetch_events_from_api(now)
-        print(f"Tourism API supplied {len(events)} upcoming events")
-        if not events:
-            raise RuntimeError("Tourism API returned no usable upcoming events")
-    except Exception as api_error:
-        print(f"Tourism API unavailable: {api_error}", file=sys.stderr)
-        events = fetch_events_from_page(now)
+        try:
+            events = fetch_events_from_api(now)
+            print(f"Tourism API supplied {len(events)} upcoming events")
+            if not events:
+                raise RuntimeError("Tourism API returned no usable upcoming events")
+        except Exception as api_error:
+            print(f"Tourism API unavailable: {api_error}", file=sys.stderr)
+            events = fetch_events_from_page(now)
+    except Exception as page_error:
+        print(f"Tourism events page unavailable: {page_error}", file=sys.stderr)
+        events = previous.get("events", [])
+        if events:
+            print(f"Preserving {len(events)} events from the previous feed", file=sys.stderr)
 
     events.sort(key=lambda item: item["start"])
     events = events[:20]
