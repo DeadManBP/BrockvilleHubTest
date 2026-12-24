@@ -1,6 +1,6 @@
 {
  "source": "https://brockvilletourism.com/shows-and-events/",
- "updated_at": "2026-12-23T18:00:40.913310-05:00",
+ "updated_at": "2026-12-24T01:11:15.381656-05:00",
  "count": 20,
  "events": [
   {
@@ -8,27 +8,6 @@
    "url": "https://brockvilletourism.com/event/river-of-lights/",
    "start": "2026-11-28 18:00:00",
    "end": "2027-01-03 22:00:00",
-   "location": "Blockhouse Island"
-  },
-  {
-   "title": "Clow’s Christmas Trail",
-   "url": "https://brockvilletourism.com/event/clows-christmas-trail/",
-   "start": "2026-12-15 18:00:00",
-   "end": "2026-12-23 20:30:00",
-   "location": "2224 Hallecks Rd West, Brockville"
-  },
-  {
-   "title": "Free AQ Holiday Train Rides",
-   "url": "https://brockvilletourism.com/event/free-aq-holiday-train-rides/",
-   "start": "2026-12-19 18:00:00",
-   "end": "2026-12-23 19:30:00",
-   "location": "Blockhouse Island"
-  },
-  {
-   "title": "Free AQ Holiday Train Rides",
-   "url": "https://brockvilletourism.com/event/free-aq-holiday-train-rides-2/",
-   "start": "2026-12-26 18:00:00",
-   "end": "2026-12-30 19:30:00",
    "location": "Blockhouse Island"
   },
   {
@@ -130,6 +109,13 @@
    "location": "Memorial Centre, 100 Magedoma Blvd, Brockville ON"
   },
   {
+   "title": "Brockville Braves Home Game",
+   "url": "https://brockvilletourism.com/event/brockville-braves-home-game-8-19/",
+   "start": "2027-01-29 19:30:00",
+   "end": "2027-01-29 21:30:00",
+   "location": "Brockville Memorial Centre, 100 Magedoma Blvd, Brockville"
+  },
+  {
    "title": "Free Public Skating at Youth Arena Sponsored by LA Knapp Inc",
    "url": "https://brockvilletourism.com/event/free-public-skating-at-youth-arena-sponsored-by-la-knapp-inc-11/",
    "start": "2027-01-30 20:00:00",
@@ -142,6 +128,20 @@
    "start": "2027-02-01 09:00:00",
    "end": "2027-02-01 10:00:00",
    "location": "Memorial Centre, 100 Magedoma Blvd, Brockville ON"
+  },
+  {
+   "title": "Brockville Braves Home Game",
+   "url": "https://brockvilletourism.com/event/brockville-braves-home-game-8-20/",
+   "start": "2027-02-05 19:30:00",
+   "end": "2027-02-05 21:30:00",
+   "location": "Brockville Memorial Centre, 100 Magedoma Blvd, Brockville"
+  },
+  {
+   "title": "Free Public Skating at Youth Arena Sponsored by LA Knapp Inc",
+   "url": "https://brockvilletourism.com/event/free-public-skating-at-youth-arena-sponsored-by-la-knapp-inc-12/",
+   "start": "2027-02-06 20:00:00",
+   "end": "2027-02-06 21:00:00",
+   "location": "Youth Arena, 138 Broadway Ave, Brockville ON"
   }
  ],
  "notices_source": "https://brockville.com/announcements/",
