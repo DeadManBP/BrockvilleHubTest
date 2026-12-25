@@ -38,6 +38,12 @@ android {
             }
         }
         release {
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
             if (!System.getenv("HUB_KEYSTORE_FILE").isNullOrBlank()) {
                 signingConfig = signingConfigs.getByName("hub")
             }

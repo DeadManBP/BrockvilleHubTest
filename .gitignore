@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.gradle/
+build/
+**/build/
+*.apk
+*.aab
+*.keystore
+*.jks
+local.properties
+.idea/
+*.iml
+.DS_Store

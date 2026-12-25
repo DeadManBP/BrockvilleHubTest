@@ -32,6 +32,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Test update_events.py
+        run: python -m unittest discover -s src/tests
+
       - name: Generate events.json
         run: python src/tools/update_events.py --out data/events.json
 

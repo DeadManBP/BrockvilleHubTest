@@ -9,7 +9,8 @@
     "f": "https://www.facebook.com/1000IslandsPizzeria"
   },
   "Luna Pizzeria & Restaurant": {
-    "w": "http://www.lunapizza.com/", "f": "https://www.facebook.com/LunaPizzeria/"
+    "w": "https://lunapizzeria.com/",
+    "f": "https://www.facebook.com/LunaPizzeria/"
   },
   "Papa's Pizzaland": {
     "w": "https://papasbrockville.meemup.com/", "f": "https://www.facebook.com/p/Papas-Pizzaland-Brockville-61552105375866/"
@@ -77,9 +78,6 @@
   },
   "Island Delight": {
     "w": "http://www.islanddelight.ca/"
-  },
-  "Luna Pizzeria & Restaurant": {
-    "w": "https://lunapizzeria.com/"
   },
   "Nakhon Thai": {
     "w": "https://nakhonthai.ca/",
@@ -341,28 +339,4 @@
     })();
   };
   if(location.hash === '#eat'){ setTimeout(function(){ if(window.augmentEat) augmentEat(); }, 60); }
-})();
-(function(){
-  var orig = window.augmentEat;
-  window.augmentEat = function(){
-    try{ if(orig) orig.apply(this, arguments); }catch(e){}
-    try{
-      document.querySelectorAll('#m .tile, #m .card').forEach(function(el){
-        var t = el.textContent || '';
-        if(t.indexOf('Moose McGuire') !== -1) el.remove();
-      });
-    }catch(e){}
-  };
-})();
-(function(){
-  var origK = window.augmentEat;
-  window.augmentEat = function(){
-    try{ if(origK) origK.apply(this, arguments); }catch(e){}
-    try{
-      document.querySelectorAll('#m .tile, #m .card').forEach(function(el){
-        var t = el.textContent || '';
-        if(t.indexOf('Keystorm') !== -1) el.remove();
-      });
-    }catch(e){}
-  };
 })();
