@@ -16,127 +16,6 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Prepare Eat and Drink
-        working-directory: BrockvilleTestHub
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import re
-          p = Path('app/src/main/assets/index.html')
-          s = p.read_text(encoding='utf-8')
-
-          s = s.replace("'🍴 Eat & Drink':'#eat'", "'🍴 Eat & Drink':'__HUB_EAT__'")
-          old_cards = "const cards=(a)=>a.map(x=>LINKS[x]?`<button class=\"tile\" onclick=\"openLink('${LINKS[x]}')\">${x}</button>`:`<button class=\"tile\">${x}</button>`).join('');"
-          new_cards = "const cards=(a)=>a.map(x=>x==='🍴 Eat & Drink'?`<button class=\"tile\" data-p=\"eat\">${x}</button>`:LINKS[x]?`<button class=\"tile\" onclick=\"openLink('${LINKS[x]}')\">${x}</button>`:`<button class=\"tile\">${x}</button>`).join('');"
-          s = s.replace(old_cards, new_cards, 1)
-
-          home_tile = '<button class="tile" data-p="explore">❤️<b>Things To Do</b><span>Explore Brockville</span></button>'
-          eat_tile = '<button class="tile" data-p="eat">🍴<b>Eat & Drink</b><span>Restaurants, cafés & pubs</span></button>'
-          if eat_tile not in s:
-              if home_tile not in s:
-                  raise SystemExit('Home Things To Do tile not found')
-              s = s.replace(home_tile, home_tile + eat_tile, 1)
-
-          eat_page = '''<div class="pagehead"><button class="back" data-p="more">←</button><h2>Eat & Drink</h2></div>
-          <div class="card"><div class="cardbody"><span class="badge">BROCKVILLE DINING</span><h3>Local food & drink</h3><p class="muted">Restaurants, cafés, takeout, pubs and international food around Brockville.</p><button class="tile primary" style="width:100%" onclick="openLink('https://brockvilletourism.com/eat-and-drink/restaurants/')">📋 Full Brockville Tourism Restaurant Directory</button></div></div>
-          <section class="sec"><h3>🍕 Pizza & Italian</h3><div class="grid">
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=1000+Islands+Restaurant+%26+Pizzeria%2C+Brockville%2C+ON')">🍕<b>1000 Islands Restaurant & Pizzeria</b><span>226 King St W · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Luna+Pizzeria+%26+Restaurant%2C+Brockville%2C+ON')">🍕<b>Luna Pizzeria & Restaurant</b><span>365 Stewart Blvd · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=241+Pizza%2C+Brockville%2C+ON')">🍕<b>241 Pizza</b><span>101 King St W · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Papa%27s+Pizzaland%2C+Brockville%2C+ON')">🍕<b>Papa's Pizzaland</b><span>191 King St W · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=The+Mill+Restaurant%2C+Brockville%2C+ON')">🍝<b>The Mill - A Taste of Italy</b><span>123 Water St W · Maps</span></button>
-          </div></section>
-          <section class="sec"><h3>☕ Cafés & Breakfast</h3><div class="grid">
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Boboli%2C+Brockville%2C+ON')">☕<b>Boboli</b><span>32 King St W · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Cosies%2C+Brockville%2C+ON')">☕<b>Cosies</b><span>45 King St W · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Richard%27s+Coffeehouse%2C+Brockville%2C+ON')">☕<b>Richard's Coffeehouse</b><span>Café · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Jon%27s+Restaurant%2C+Brockville%2C+ON')">🍳<b>Jon's Restaurant</b><span>Diner & breakfast · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Sweet+Ofelia+Cafe+%26+Market%2C+Brockville%2C+ON')">☕<b>Sweet Ofelia Cafe & Market</b><span>Café & market · Maps</span></button>
-          </div></section>
-          <section class="sec"><h3>🍟 Fish & Chips / Casual</h3><div class="grid">
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Don%27s+Fish+%26+Chips%2C+Brockville%2C+ON')">🍟<b>Don's Fish & Chips</b><span>40 Water St W · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Manoll%27s+Fish+%26+Chips%2C+Brockville%2C+ON')">🍟<b>Manoll's Fish & Chips</b><span>11 Buell St · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Fat+Les+Waterfront+Patio+and+Chip+Stands%2C+Brockville%2C+ON')">🍟<b>Fat Les</b><span>Waterfront casual · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Sam%27s+Grill%2C+Brockville%2C+ON')">🍔<b>Sam's Grill</b><span>Burgers & poutine · Maps</span></button>
-          </div></section>
-          <section class="sec"><h3>🥡 Chinese & Chinese-Thai</h3><div class="grid">
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Lee%27s+Kitchen+Restaurant%2C+2523+Parkedale+Ave%2C+Brockville%2C+ON')">🥡<b>Lee's Kitchen</b><span>2523 Parkedale Ave · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Golden+Gate+Restaurant%2C+172+King+St+W%2C+Brockville%2C+ON')">🥡<b>Golden Gate Restaurant</b><span>172 King St W · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Island+Delight+Restaurant%2C+140+King+St+W%2C+Brockville%2C+ON')">🥡<b>Island Delight</b><span>140 King St W · Maps</span></button>
-          </div></section>
-          <section class="sec"><h3>🌮 International</h3><div class="grid">
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Nakhon+Thai%2C+Brockville%2C+ON')">🍜<b>Nakhon Thai</b><span>Thai · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Indian+Cuisine+Hub%2C+Brockville%2C+ON')">🍛<b>Indian Cuisine Hub</b><span>Indian · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Shawarma+Garden%2C+Brockville%2C+ON')">🥙<b>Shawarma Garden</b><span>Middle Eastern · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Pho+Hut%2C+Brockville%2C+ON')">🍜<b>Pho Hut</b><span>Vietnamese · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=One+Love+Jamaican+Cuisine%2C+Brockville%2C+ON')">🇯🇲<b>One Love Jamaican Cuisine</b><span>Jamaican · Maps</span></button>
-          </div></section>
-          <section class="sec"><h3>🍺 Pubs & Bars</h3><div class="grid">
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Barley+Mow%2C+Brockville%2C+ON')">🍺<b>Barley Mow</b><span>Pub & grill · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Keystorm+Pub%2C+Brockville%2C+ON')">🍻<b>Keystorm Pub</b><span>2 Court House Ave · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=1000+Islands+Brewing%2C+Brockville%2C+ON')">🍺<b>1000 Islands Brewing</b><span>65 King St W · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Finnigan%27s+Tavern%2C+Brockville%2C+ON')">🍻<b>Finnigan's Tavern</b><span>72 King St W · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Moose+McGuire%27s%2C+Brockville%2C+ON')">🍺<b>Moose McGuire's</b><span>6 Broad St · Maps</span></button>
-          </div></section>'''
-          s2, count = re.subn(r"eat:`.*?`,\nmore:", 'eat:`' + eat_page.replace('`','\\`') + '`,\nmore:', s, count=1, flags=re.S)
-          if count != 1:
-              raise SystemExit('Could not replace Eat & Drink page')
-          p.write_text(s2, encoding='utf-8')
-          PY
-
-      - name: Add Local Directory
-        working-directory: BrockvilleTestHub
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import re
-          p = Path('app/src/main/assets/index.html')
-          s = p.read_text(encoding='utf-8')
-
-          directory_page = '''<div class="pagehead"><button class="back" data-p="home">←</button><h2>Local Directory</h2></div>
-          <div class="card"><div class="cardbody"><span class="badge">BROCKVILLE LOCAL</span><h3>Shopping & Services</h3><p class="muted">A curated starting point for local shops, specialty stores and useful services. Listings open in Google Maps.</p><button class="tile primary" style="width:100%" onclick="openLink('https://www.downtownbrockville.com/businessdirectory/')">📋 Full Downtown Brockville Business Directory</button></div></div>
-          <section class="sec"><h3>🛍️ Shopping & Specialty</h3><div class="grid">
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=H+%26+T+Comics+and+Collectables%2C+Brockville%2C+ON')">🎮<b>H & T Comics and Collectables</b><span>Comics, cards & collectibles · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Spitfire+Records%2C+Brockville%2C+ON')">💿<b>Spitfire Records</b><span>Records & music · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Golden+Age+Comics+and+Collectibles%2C+Brockville%2C+ON')">🦸<b>Golden Age Comics & Collectibles</b><span>Comics & collectibles · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Cover+to+Cover%2C+88+King+St+W%2C+Brockville%2C+ON')">📚<b>Cover to Cover</b><span>Independent bookstore · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Casual+Living%2C+6+Broad+St%2C+Brockville%2C+ON')">🛋️<b>Casual Living</b><span>Furniture & home décor · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Dollar+Bazaar+Plus%2C+30+King+St+W%2C+Brockville%2C+ON')">🛒<b>Dollar Bazaar Plus</b><span>Discount & everyday goods · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Alan+Browns+Clothing%2C+56+King+St+W%2C+Brockville%2C+ON')">👔<b>Alan Browns Clothing</b><span>Clothing & formalwear · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=River+West+Co%2C+80+King+St+W%2C+Brockville%2C+ON')">👕<b>River West Co.</b><span>Clothing & lifestyle · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Penny%27s+Jewellery%2C+56+King+St+E%2C+Brockville%2C+ON')">💍<b>Penny's Jewellery</b><span>Jewellery & gifts · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=The+Coin+Hunter%2C+Brockville%2C+ON')">🪙<b>The Coin Hunter</b><span>Coins & collectibles · Maps</span></button>
-          </div></section>
-          <section class="sec"><h3>🔧 Local Services</h3><div class="grid">
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Dependable+Vacuum%2C+17+Apple+St%2C+Brockville%2C+ON')">🧹<b>Dependable Vacuum</b><span>Vacuum sales & repair · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Hang+Ups+Creative+Picture+Framing%2C+24+St+Andrew+St%2C+Brockville%2C+ON')">🖼️<b>Hang Ups Creative Picture Framing</b><span>Custom framing · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Artistic+Hair+Gallery%2C+47+Broad+St%2C+Brockville%2C+ON')">💇<b>Artistic Hair Gallery</b><span>Hair salon · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Flair+FX+Salon+%2B+Spa%2C+Brockville%2C+ON')">💆<b>Flair FX Salon + Spa</b><span>Salon & spa · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=City+Taxi%2C+223+King+St+W%2C+Brockville%2C+ON')">🚕<b>City Taxi</b><span>Local transportation · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Service+Canada+Centre%2C+14+Court+House+Ave%2C+Brockville%2C+ON')">🇨🇦<b>Service Canada Centre</b><span>Federal government services · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=McDougall+Insurance+%26+Financial%2C+35+King+St+W%2C+Brockville%2C+ON')">💼<b>McDougall Insurance & Financial</b><span>Insurance & financial services · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Leonard+Group+Financial%2C+9+Broad+St%2C+Brockville%2C+ON')">💰<b>Leonard Group Financial</b><span>Financial planning · Maps</span></button>
-          <button class="tile" onclick="openLink('https://www.google.com/maps/search/?api=1&query=Brockville+Yacht+Club%2C+3+St+Paul+St%2C+Brockville%2C+ON')">⛵<b>Brockville Yacht Club</b><span>Boating & marina services · Maps</span></button>
-          </div></section>'''
-
-          # Add a dedicated page before the existing More page.
-          if 'directory:`' not in s:
-              s2, count = re.subn(r"more:`", 'directory:`' + directory_page.replace('`','\\`') + '`,\nmore:`', s, count=1)
-              if count != 1:
-                  raise SystemExit('Could not add Local Directory page')
-              s = s2
-
-          # Add a prominent Home tile beside Eat & Drink.
-          directory_tile = '<button class="tile" data-p="directory">🛍️<b>Local Directory</b><span>Shopping & services</span></button>'
-          if directory_tile not in s:
-              anchor = '<button class="tile" data-p="eat">🍴<b>Eat & Drink</b><span>Restaurants, cafés & pubs</span></button>'
-              if anchor not in s:
-                  raise SystemExit('Eat & Drink home tile not found')
-              s = s.replace(anchor, anchor + directory_tile, 1)
-
-          p.write_text(s, encoding='utf-8')
-          PY
-
       - name: Set up Java 17
         uses: actions/setup-java@v4
         with:
@@ -161,20 +40,20 @@ jobs:
           base64 -d BrockvilleTestHub/signing/hub-release.keystore.enc.b64 | openssl enc -d -aes-256-cbc -pbkdf2 -pass env:HUB_SIGNING_PASSWORD -out "$RUNNER_TEMP/hub.keystore"
           test -s "$RUNNER_TEMP/hub.keystore"
 
-      - name: Build debug APK
+      - name: Build release APK
         working-directory: BrockvilleTestHub
         env:
           HUB_KEYSTORE_FILE: ${{ runner.temp }}/hub.keystore
           HUB_KEYSTORE_PASSWORD: ${{ secrets.HUB_SIGNING_PASSWORD }}
           HUB_KEY_ALIAS: brockvillehub
           HUB_KEY_PASSWORD: ${{ secrets.HUB_SIGNING_PASSWORD }}
-        run: gradle :app:assembleDebug --stacktrace -PhubVersionCode=${{ github.run_number }} -PhubVersionName=0.2.${{ github.run_number }}
+        run: gradle :app:assembleRelease --stacktrace -PhubVersionCode=${{ github.run_number }} -PhubVersionName=0.2.${{ github.run_number }}
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: BrockvilleHub-debug-apk
-          path: BrockvilleTestHub/app/build/outputs/apk/debug/app-debug.apk
+          name: BrockvilleHub-release-apk
+          path: BrockvilleTestHub/app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error
           retention-days: 7
 
@@ -183,4 +62,4 @@ jobs:
         with:
           tag_name: v${{ github.run_number }}
           name: Brockville Hub Build ${{ github.run_number }}
-          files: BrockvilleTestHub/app/build/outputs/apk/debug/app-debug.apk
+          files: BrockvilleTestHub/app/build/outputs/apk/release/app-release.apk
