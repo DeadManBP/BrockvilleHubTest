@@ -189,8 +189,24 @@ body.on-subpage #m .pagehead{display:none}
 .hub-tabs::-webkit-scrollbar{display:none}
 .hub-tab{flex:0 0 auto;padding:8px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:inherit;font-size:13.5px;cursor:pointer;white-space:nowrap}
 .hub-tab.on{background:#FFD34D;border-color:#FFD34D;color:#20303C;font-weight:700}
-</style></head><body><div class="app"><header class="hero" id="main-hero"><img class="ph hero-bg" data-ph="blockhouse" alt=""><div><span class="logo">B</span><span class="brand">Brockville Hub</span><div class="sub">City of the 1000 Islands • Ontario</div><div class="sub hero-date" id="hero-date"></div></div><h1>Your city.<br>One place.</h1><div class="muted">News, services, events and things to do.</div><input id="q" class="search" placeholder="🔎 Search Brockville Hub"></header><header class="subbar" id="sub-bar"><button class="back" id="sub-back" aria-label="Back">←</button><h2 id="sub-title">Brockville Hub</h2><button class="back" id="sub-search" aria-label="Search">🔎</button></header><main id="m"></main>
-<nav class="bottom"><button data-p="home">⌂<br>Home</button><button data-p="events">◷<br>Events</button><button data-p="eat">🍴<br>Eat &amp; Drink</button><button data-p="map">⌖<br>Map</button><button data-p="more">☰<br>More</button></nav></div>
+/* UI & icon polish: SVG nav, matching tunnel hero logo, expanded icon families, smooth transitions */
+.bottom button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-weight:600}
+.bottom button svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;transition:transform .14s ease}
+.bottom button.active svg{transform:translateY(-1px);filter:drop-shadow(0 2px 6px rgba(67,192,206,.45))}
+.subbar .back{display:grid;place-items:center;width:38px;height:38px;padding:0}
+.subbar .back svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.hero .logo{padding-top:0}
+.hero .logo::after{display:none}
+.hero .logo svg{width:34px;height:40px;display:block}
+.tile[data-kind="food"] .hub-icon{background:linear-gradient(180deg,#D97724,#9A4B16);border-color:rgba(255,214,165,.25);border-bottom-color:#F2B33D}
+.tile[data-kind="shop"] .hub-icon{background:linear-gradient(180deg,#1D8A78,#115A4F);border-color:rgba(167,243,208,.22);border-bottom-color:#43C0CE}
+.tile[data-kind="safety"] .hub-icon{background:linear-gradient(180deg,#C84B31,#8F2D1C);border-color:rgba(255,200,180,.24);border-bottom-color:#F0A37E}
+.tile[data-kind="fav"] .hub-icon{background:linear-gradient(180deg,#D4A024,#9A6E12);border-color:rgba(255,235,170,.28);border-bottom-color:#FFE082}
+.stat{border-top:2px solid rgba(67,192,206,.35)}
+@keyframes hubFadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+#m > *{animation:hubFadeIn .16s ease-out}
+</style></head><body><div class="app"><header class="hero" id="main-hero"><img class="ph hero-bg" data-ph="blockhouse" alt=""><div><span class="logo" aria-hidden="true"><svg viewBox="0 0 36 42"><path d="M4 36V19a14 14 0 0 1 28 0v17H4z" fill="none" stroke="#EBDFC6" stroke-width="3.2"/><path d="M10 36V20a8 8 0 0 1 16 0v16" fill="none" stroke="#43C0CE" stroke-width="2.2"/><circle cx="18" cy="11.5" r="2.2" fill="#FFD34D"/><path d="M2 35c5-2 10 2 16 0s11 2 16 0v5H2z" fill="#2A9DB8"/></svg></span><span class="brand">Brockville Hub</span><div class="sub">City of the 1000 Islands • Ontario</div><div class="sub hero-date" id="hero-date"></div></div><h1>Your city.<br>One place.</h1><div class="muted">News, services, events and things to do.</div><input id="q" class="search" placeholder="🔎 Search Brockville Hub"></header><header class="subbar" id="sub-bar"><button class="back" id="sub-back" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button><h2 id="sub-title">Brockville Hub</h2><button class="back" id="sub-search" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button></header><main id="m"></main>
+<nav class="bottom"><button data-p="home"><svg viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/></svg><span>Home</span></button><button data-p="events"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 9.5h18"/></svg><span>Events</span></button><button data-p="eat"><svg viewBox="0 0 24 24"><path d="M5 3v7a3 3 0 0 0 6 0V3M8 3v18M17 3c-2 2.5-2 6 0 8v10M17 3v18"/></svg><span>Eat &amp; Drink</span></button><button data-p="map"><svg viewBox="0 0 24 24"><path d="M12 21s-6-5.3-6-10.5a6 6 0 1 1 12 0C18 15.7 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.2"/></svg><span>Map</span></button><button data-p="more"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="19" cy="12" r="1.6" fill="currentColor"/></svg><span>More</span></button></nav></div>
 <script>
 
 async function loadWeather(){try{const u='https://api.open-meteo.com/v1/forecast?latitude=44.5895&longitude=-75.6843&current=temperature_2m,weather_code,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&temperature_unit=celsius&wind_speed_unit=kmh&timezone=America%2FToronto&forecast_days=3';const r=await fetch(u);const d=await r.json();const w={0:'Clear',1:'Mainly clear',2:'Partly cloudy',3:'Overcast',45:'Fog',48:'Fog',51:'Light drizzle',53:'Drizzle',55:'Drizzle',61:'Light rain',63:'Rain',65:'Heavy rain',71:'Light snow',73:'Snow',75:'Heavy snow',80:'Rain showers',81:'Rain showers',82:'Heavy showers',95:'Thunderstorms',96:'Thunderstorms',99:'Thunderstorms'};document.getElementById('weather-title').textContent='🌤️ '+(w[d.current.weather_code]||'Current weather');document.getElementById('weather-main').textContent='Brockville, Ontario · Updated '+new Date().toLocaleTimeString([], {hour:'numeric',minute:'2-digit'});document.getElementById('weather-temp').textContent=Math.round(d.current.temperature_2m)+'°C';document.getElementById('weather-wind').textContent=Math.round(d.current.wind_speed_10m)+' km/h';const days=d.daily.time.map((x,i)=>new Date(x+'T12:00:00').toLocaleDateString([], {weekday:'short'})+': '+Math.round(d.daily.temperature_2m_max[i])+'°/'+Math.round(d.daily.temperature_2m_min[i])+'° · '+d.daily.precipitation_probability_max[i]+'% rain');document.getElementById('weather-forecast').textContent=days.join('  •  ');try{var wc=document.getElementById('weather-card');if(wc)localStorage.setItem('hub_weather_cache_v2',JSON.stringify({t:Date.now(),html:wc.innerHTML}))}catch(e2){}}catch(e){var wm=document.getElementById('weather-main');if(wm)wm.textContent='Weather unavailable right now. Tap below for the official forecast.';var wf=document.getElementById('weather-forecast');if(wf)wf.textContent=''}}
@@ -393,8 +409,12 @@ loadWeather();
 (function(){
   var KIND = [
     [/🌊|🚣|⛵|🎣|🏖|💧|🌧/, 'river'],
-    [/🚂|🏛|📜|🏰|📸|🎭|🎨/, 'heritage'],
+    [/🚂|🏛|📜|🏰|📸|🎭|🎨|📅/, 'heritage'],
     [/🚨|⚠|🚧|🕳|💡|❄/, 'alert'],
+    [/🛡|🏥|🚑|🚒|👮|☎/, 'safety'],
+    [/🍴|🍕|☕|🍔|🍟|🍺|🍻|🍜|🍣|🧁|🍦|🍽/, 'food'],
+    [/🛒|🛍|💊|📚|💿|🛋|👔|👕|💍|🪙/, 'shop'],
+    [/⭐|★/, 'fav'],
     [/🌳|🌲|🏞|🦆/, 'nature'],
     [/🗑|🚌|🏢|🗳|📢|📰|📺|📻/, 'city']
   ];

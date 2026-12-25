@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Distant moonlit horizon haze -->
+    <path android:pathData="M18,74 A36,36 0 0 1 90,74 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="54" android:centerY="62" android:gradientRadius="40"
+                android:startColor="#4056D4E0" android:endColor="#0056D4E0"/>
+        </aapt:attr>
+    </path>
+
+    <!-- Limestone masonry outer shadow / 3D depth -->
+    <path android:fillColor="#3A2D1E"
+        android:pathData="M26,86 L26,49 A28,28 0 0 1 82,49 L82,86 Z"/>
+
+    <!-- Main 1860 limestone arch body with vertical lighting gradient -->
+    <path android:fillType="evenOdd"
+        android:pathData="M28,86 L28,49 A26,26 0 0 1 80,49 L80,86 Z M37,86 L37,51 A17,17 0 0 1 71,51 L71,86 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="28" android:startY="23" android:endX="80" android:endY="86">
+                <item android:offset="0.0" android:color="#F5EBD6"/>
+                <item android:offset="0.45" android:color="#D9C39A"/>
+                <item android:offset="1.0" android:color="#9C845C"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Top bevel highlight on limestone arch -->
+    <path android:strokeColor="#FFF7E6" android:strokeWidth="1.2" android:strokeAlpha="0.65" android:fillColor="#00000000"
+        android:pathData="M29,85 L29,49 A25,25 0 0 1 79,49 L79,85"/>
+
+    <!-- Cut-stone voussoir mortar joints for realistic masonry -->
+    <path android:strokeColor="#5C4A33" android:strokeWidth="0.9" android:strokeAlpha="0.55" android:fillColor="#00000000"
+        android:pathData="M54,23 L54,34 M41,26 L45,36 M67,26 L63,36 M31,36 L39,43 M77,36 L69,43 M28,49 L37,51 M80,49 L71,51 M28,62 L37,62 M80,62 L71,62 M28,74 L37,74 M80,74 L71,74"/>
+
+    <!-- Inner recessed stone rim -->
+    <path android:strokeColor="#4A3A27" android:strokeWidth="1.8" android:fillColor="#00000000"
+        android:pathData="M37,86 L37,51 A17,17 0 0 1 71,51 L71,86"/>
+
+    <!-- Deep tunnel interior with perspective glow -->
+    <path android:pathData="M38,86 L38,51 A16,16 0 0 1 70,51 L70,86 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="54" android:centerY="62" android:gradientRadius="26"
+                android:startColor="#1A6A85" android:centerColor="#0A2838" android:endColor="#040D14"/>
+        </aapt:attr>
+    </path>
+
+    <!-- Illuminated inner tunnel ribs (light-show perspective) -->
+    <path android:strokeColor="#4FE0EC" android:strokeWidth="2.4" android:strokeAlpha="0.85" android:fillColor="#00000000"
+        android:pathData="M42,86 L42,54 A12,12 0 0 1 66,54 L66,86"/>
+    <path android:strokeColor="#27A8C4" android:strokeWidth="2.0" android:strokeAlpha="0.7" android:fillColor="#00000000"
+        android:pathData="M46,86 L46,57 A8,8 0 0 1 62,57 L62,86"/>
+    <path android:strokeColor="#16607F" android:strokeWidth="1.5" android:strokeAlpha="0.6" android:fillColor="#00000000"
+        android:pathData="M49.5,86 L49.5,60 A4.5,4.5 0 0 1 58.5,60 L58.5,86"/>
+
+    <!-- Warm overhead tunnel lantern glow halo -->
+    <path android:pathData="M54,39 m-9,0 a9,9 0 1 0 18,0 a9,9 0 1 0 -18,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="54" android:centerY="39" android:gradientRadius="9"
+                android:startColor="#CCFFD35C" android:endColor="#00FFD35C"/>
+        </aapt:attr>
+    </path>
+    <!-- Lantern bulb -->
+    <path android:fillColor="#FFF0B8"
+        android:pathData="M54,39 m-2.6,0 a2.6,2.6 0 1 0 5.2,0 a2.6,2.6 0 1 0 -5.2,0"/>
+
+    <!-- St. Lawrence River back swell -->
+    <path android:pathData="M0,80 C18,74 34,85 54,79 C74,73 90,84 108,78 L108,108 L0,108 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="54" android:startY="75" android:endX="54" android:endY="108">
+                <item android:offset="0.0" android:color="#2388A8"/>
+                <item android:offset="0.5" android:color="#104C66"/>
+                <item android:offset="1.0" android:color="#062233"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Tunnel light reflection shimmering on water -->
+    <path android:pathData="M42,81 L66,81 L62,102 L46,102 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="54" android:startY="81" android:endX="54" android:endY="102">
+                <item android:offset="0.0" android:color="#667CE0E9"/>
+                <item android:offset="1.0" android:color="#007CE0E9"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Front river wave with specular highlight -->
+    <path android:pathData="M0,90 C16,84 32,94 52,88 C72,82 88,92 108,87 L108,108 L0,108 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="54" android:startY="84" android:endX="54" android:endY="108">
+                <item android:offset="0.0" android:color="#39B4C9"/>
+                <item android:offset="0.45" android:color="#15607D"/>
+                <item android:offset="1.0" android:color="#072334"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:strokeColor="#99EAF3" android:strokeWidth="1.1" android:strokeAlpha="0.55" android:fillColor="#00000000"
+        android:pathData="M0,90 C16,84 32,94 52,88 C72,82 88,92 108,87"/>
+</vector>
